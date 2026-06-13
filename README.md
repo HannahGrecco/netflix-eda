@@ -15,7 +15,7 @@ In the initial stage of the project, the dataset was cleaned and prepared for an
   - 10 columns
   - 7,100 rows
 - Checked for missing values:
-  - No null values found in the dataset
+  - One column contained missing values, but it was not relevant for the current outlier analysis
 
 ---
 
